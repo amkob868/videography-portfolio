@@ -1,0 +1,46 @@
+/*
+ * Design tokens. Paper-light, one sans for everything, quiet.
+ * The single accent (desert clay, the colour of the logo mark's dot) is used for hover
+ * titles, links on hover and focus rings. Nothing else is coloured.
+ */
+:root {
+  /* Color */
+  --paper: #f3f1ec;
+  --paper-2: #e9e6df;
+  --paper-3: #dedad1;
+  --ink: #141414;
+  --ink-2: #4d4b47;
+  --ink-3: #8a8780;
+  --line: rgba(20, 20, 20, 0.14);
+  --line-strong: rgba(20, 20, 20, 0.4);
+  --accent: #c8744a;
+  --accent-ink: #b35f36; /* darker for text on paper (≈4.8:1) */
+  --title-ink: #1f3b8f; /* navy: the hover titles over stills in the work grid */
+  --error: #b8412c;
+  --success: #3f7a3a;
+
+  /* Type */
+  --font-sans:
+    'Instrument Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+  --font-serif: 'Instrument Serif', 'Iowan Old Style', Georgia, serif;
+
+  --text-sm: 0.9375rem;
+  --text-base: 1.0625rem;
+  --text-lg: 1.25rem;
+  --text-xl: clamp(1.5rem, 1.2rem + 1.2vw, 2.125rem);
+  --text-2xl: clamp(2rem, 1.4rem + 2.2vw, 3.25rem);
+  --text-title: clamp(2.5rem, 2rem + 3.5vw, 5.5rem); /* hover titles */
+
+  /* Layout */
+  --container: 1720px;
+  --gutter: clamp(1.25rem, 4vw, 5rem);
+  --section: clamp(5rem, 9vw, 8rem);
+  --gap: clamp(1rem, 1.6vw, 1.5rem);
+  --radius: 2px;
+  --nav-h: 5.5rem;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 180ms;
+  --dur: 400ms;
+}

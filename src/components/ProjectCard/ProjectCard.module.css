@@ -1,0 +1,89 @@
+.card {
+  min-width: 0;
+}
+.link {
+  display: block;
+  color: var(--ink);
+}
+.frame {
+  position: relative;
+  display: block;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: var(--paper-2);
+}
+.frame > picture {
+  position: absolute;
+  inset: 0;
+}
+.poster,
+.loop {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: opacity var(--dur) var(--ease-out);
+}
+/* The loop fades in over the still once it is actually playing. */
+.loop {
+  opacity: 0;
+  pointer-events: none;
+}
+.loopVisible {
+  opacity: 1;
+}
+
+/* Title: large italic, appears over the still on hover / keyboard focus */
+.title {
+  position: absolute;
+  left: 4%;
+  bottom: 2%;
+  right: 4%;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: var(--text-title);
+  line-height: 0.95;
+  color: var(--title-ink);
+  opacity: 0;
+  transform: translateY(0.15em);
+  transition:
+    opacity var(--dur) var(--ease-out),
+    transform var(--dur) var(--ease-out);
+  text-shadow: 0 1px 28px rgba(255, 255, 255, 0.35);
+  pointer-events: none;
+}
+.link:hover .title,
+.link:focus-visible .title {
+  opacity: 1;
+  transform: none;
+}
+.link:hover .poster {
+  opacity: 0.85;
+}
+.link:focus-visible {
+  outline-offset: 4px;
+}
+
+/* Caption below the still: only on devices without hover */
+.caption {
+  display: none;
+  padding-top: 0.6rem;
+  font-size: var(--text-sm);
+}
+.captionMeta {
+  color: var(--ink-3);
+}
+@media (hover: none) {
+  .caption {
+    display: block;
+  }
+  .title {
+    display: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .loop {
+    display: none;
+  }
+}

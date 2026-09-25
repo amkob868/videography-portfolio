@@ -1,0 +1,9 @@
+node_modules
+dist
+infra/node_modules
+infra/cdk.out
+infra/cdk-outputs.json
+package-lock.json
+infra/package-lock.json
+media
+public/sitemap.xml

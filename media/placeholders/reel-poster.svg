@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-label="Placeholder poster">
+  <defs>
+    <radialGradient id="g-reelposter" cx="0.68" cy="0.42" r="0.55">
+      <stop offset="0" stop-color="#5c4a5e" stop-opacity="0.85"/>
+      <stop offset="0.45" stop-color="#5c4a5e" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#0b0b0d" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="v-reelposter" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#000" stop-opacity="0.15"/>
+      <stop offset="0.6" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0.35"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="#0b0b0d"/>
+  <rect width="1600" height="900" fill="url(#g-reelposter)"/>
+  <rect x="0" y="594" width="1600" height="900" fill="#0b0b0d" opacity="0.55"/>
+  <rect x="0" y="594" width="1600" height="1.5" fill="#1c1a1f"/>
+  <rect width="1600" height="900" fill="url(#v-reelposter)"/>
+</svg>

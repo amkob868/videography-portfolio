@@ -1,0 +1,10 @@
+.intro {
+  padding-top: calc(var(--nav-h) + clamp(2rem, 5vw, 4rem));
+}
+.text {
+  max-width: 34ch;
+  font-size: var(--text-lg);
+  font-weight: 400;
+  line-height: 1.4;
+  color: var(--ink-2);
+}

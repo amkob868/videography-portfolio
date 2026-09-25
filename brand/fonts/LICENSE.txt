@@ -1,0 +1,4 @@
+Instrument Serif and Instrument Sans — Copyright 2022 The Instrument Project Authors
+(https://github.com/Instrument/instrument-serif, https://github.com/Instrument/instrument-sans)
+Licensed under the SIL Open Font License, Version 1.1. https://openfontlicense.org
+Used here to generate the Hyperreal Media logo artwork (outlines converted to SVG paths).

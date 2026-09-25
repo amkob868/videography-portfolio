@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+infra/node_modules/
+
+# Build output
+dist/
+dist-ssr/
+infra/cdk.out/
+infra/cdk-outputs.json
+*.tsbuildinfo
+
+# Environment / secrets — never commit these
+.env
+.env.*
+!.env.example
+
+# Media library: large files live in S3, not in Git.
+# Small placeholder posters (SVG) in media/placeholders are committed on purpose.
+media/**/*.mp4
+media/**/*.MP4
+media/**/*.mov
+media/**/*.MOV
+media/**/*.m4v
+media/**/*.webm
+media/**/*.mkv
+media/**/*.avi
+media/**/*.jpg
+media/**/*.jpeg
+media/**/*.png
+media/**/*.webp
+media/**/*.avif
+!media/placeholders/**
+
+# Logs / OS / editor
+npm-debug.log*
+*.log
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# Compiled helper binaries
+.cache/

@@ -1,0 +1,29 @@
+.footer {
+  margin-top: var(--section);
+  padding-block: 2.5rem max(2.5rem, env(safe-area-inset-bottom));
+  border-top: 1px solid var(--line);
+  font-size: var(--text-sm);
+}
+.inner {
+  display: grid;
+  gap: 1rem;
+}
+.who {
+  max-width: 40ch;
+  color: var(--ink-2);
+}
+.social {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+}
+.legal {
+  color: var(--ink-3);
+}
+@media (min-width: 768px) {
+  .inner {
+    grid-template-columns: 1fr auto auto;
+    align-items: baseline;
+    gap: 2rem;
+  }
+}

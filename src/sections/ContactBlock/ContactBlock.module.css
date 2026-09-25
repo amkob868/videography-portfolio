@@ -1,0 +1,14 @@
+.block {
+  padding-top: clamp(6rem, 12vw, 11rem);
+  padding-bottom: clamp(4rem, 8vw, 7rem);
+}
+.heading {
+  font-size: var(--text-xl);
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+  margin-bottom: 1.5rem;
+}
+.email {
+  font-size: var(--text-lg);
+}
