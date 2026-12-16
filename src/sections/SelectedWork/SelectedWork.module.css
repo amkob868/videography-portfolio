@@ -29,13 +29,40 @@
   grid-template-columns: 1fr;
   gap: var(--gap);
 }
-@media (min-width: 640px) {
+
+/*
+ * Editorial grid. Tiles sit on a 6-column track so a row can hold two halves or three thirds.
+ * The rules below pick spans from the number of tiles so no row is ever left short:
+ *   3, 6, 9 …  → thirds all the way down
+ *   2, 5, 8 …  → two halves lead, then thirds
+ *   4, 7, 10 … → two rows of halves lead, then thirds
+ */
+@media (min-width: 640px) and (max-width: 1099.98px) {
   .grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  /* An odd count ends with a single full-width tile instead of a half-empty row. */
+  .grid > :last-child:nth-child(odd):not(:only-child) {
+    grid-column: span 2;
   }
 }
 @media (min-width: 1100px) {
   .grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+  .grid > * {
+    grid-column: span 2;
+  }
+  .grid > :first-child:nth-last-child(3n + 2),
+  .grid > :first-child:nth-last-child(3n + 2) + * {
+    grid-column: span 3;
+  }
+  .grid > :first-child:nth-last-child(3n + 4),
+  .grid > :first-child:nth-last-child(3n + 4) ~ :nth-child(-n + 4) {
+    grid-column: span 3;
+  }
+  /* A lone tile (a filter with one project) sits at half width. */
+  .grid > :only-child {
+    grid-column: span 3;
   }
 }
