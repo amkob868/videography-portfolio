@@ -5,6 +5,7 @@
  */
 
 export const CATEGORIES = [
+  'Reel',
   'Live Music',
   'Music Video',
   'Wedding',
@@ -18,6 +19,7 @@ export type Category = (typeof CATEGORIES)[number];
 
 /** Human-friendly labels for categories (used in filters, cards and meta). */
 export const CATEGORY_LABELS: Record<Category, string> = {
+  Reel: 'Reel',
   'Live Music': 'Live Music / Concerts',
   'Music Video': 'Music Videos',
   Wedding: 'Weddings',

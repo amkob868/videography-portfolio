@@ -41,18 +41,12 @@ export const site = {
   media: {
     /** Full-width photograph in the About section. */
     banner: 'hero-poster.jpg',
-    /** Demo reel. Leave empty to hide the Reel section and its nav link until a reel exists. */
-    reelVideo: 'demo-reel.mp4' as string,
-    reelPoster: 'demo-reel.jpg',
     /** Portrait in the About section. Leave empty to hide the portrait. */
     portrait: '' as string,
   },
   /** One-line introduction under the navigation. */
   intro:
     'Videography and editing in Arizona, shooting live music, weddings, commercial work, real estate and aerials.',
-  /** Heading shown above the reel player. */
-  reelTitle: 'Demo Reel 2026',
-  reelYear: 2026,
 } as const;
 
 export type Site = typeof site;

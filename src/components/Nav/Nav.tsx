@@ -8,11 +8,10 @@ import styles from './Nav.module.css';
 
 /** Section links scroll on the home page; `contact` is its own page. */
 const LINKS = [
-  { label: 'reel', id: 'reel' },
   { label: 'work', id: 'work' },
   { label: 'services', id: 'services' },
   { label: 'about', id: 'about' },
-].filter((l) => l.id !== 'reel' || site.media.reelVideo);
+];
 const CONTACT_PATH = '/contact';
 
 /** Fixed navigation on a paper band: logo left, lowercase section links right. */

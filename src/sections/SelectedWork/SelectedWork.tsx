@@ -11,7 +11,13 @@ export function SelectedWork() {
   const [filter, setFilter] = useState<Filter>('All');
 
   const filters = useMemo<Filter[]>(
-    () => ['All', ...CATEGORIES.filter((c) => featuredProjects.some((p) => p.category === c))],
+    () => [
+      'All',
+      // The reel sits in the grid under "all" but is not a filter of its own.
+      ...CATEGORIES.filter(
+        (c) => c !== 'Reel' && featuredProjects.some((p) => p.category === c),
+      ),
+    ],
     [],
   );
   const visible =

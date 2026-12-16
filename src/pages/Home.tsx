@@ -1,6 +1,5 @@
 import { Intro } from '@/sections/Intro/Intro';
 import { SelectedWork } from '@/sections/SelectedWork/SelectedWork';
-import { Reel } from '@/sections/Reel/Reel';
 import { Services } from '@/sections/Services/Services';
 import { About } from '@/sections/About/About';
 import { ContactBlock } from '@/sections/ContactBlock/ContactBlock';
@@ -10,7 +9,6 @@ export function Home() {
   return (
     <>
       <Intro />
-      <Reel />
       <SelectedWork />
       <Services />
       <About />
