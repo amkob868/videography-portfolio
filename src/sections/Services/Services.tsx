@@ -13,7 +13,7 @@ export function Services() {
           <ul className={styles.list}>
             {services.map((s) => (
               <li key={s.name} className={styles.item}>
-                <h3 className={styles.name}>{s.name.toLowerCase()}</h3>
+                <h3 className={styles.name}>{s.name}</h3>
                 <p className={styles.note}>{s.note}</p>
               </li>
             ))}
