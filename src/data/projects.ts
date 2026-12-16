@@ -66,15 +66,17 @@ export const projects: Project[] = [
     credits: { 'Camera / Edit': 'Hyperreal Media' },
   },
   {
-    title: 'Valley Aerials',
-    slug: 'valley-aerials',
-    category: 'Drone',
-    thumbnail: 'editing-reel.jpg',
-    video: 'editing-reel.mp4',
-    loop: 'loops/editing-reel-06-11.mp4',
+    title: 'Bad Blues, live at The Rhythm Room',
+    slug: 'bad-blues-live',
+    category: 'Live Music',
+    client: 'Bad Blues',
+    year: 2026,
+    thumbnail: 'bad-blues.jpg',
+    video: 'bad-blues.mp4',
+    loop: 'loops/bad-blues-20-06.mp4',
     description:
-      'Aerial study of Phoenix and Tempe: downtown grids from directly above, Camelback at midday, and the Tempe Town Lake bridges at sunset.',
-    credits: { 'Pilot / Edit / Color': 'Hyperreal Media' },
+      'Live set from The Rhythm Room in Phoenix: a blues-rock trio in front of the club\u2019s painted backdrop. Handheld coverage from the lip of the stage with a locked wide, cut to the performance.',
+    credits: { 'Camera / Edit': 'Hyperreal Media' },
   },
 ];
 
