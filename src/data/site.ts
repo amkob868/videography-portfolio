@@ -49,7 +49,7 @@ export const site = {
   },
   /** One-line introduction under the navigation. */
   intro:
-    'Hyperreal Media is a videographer and editor in Arizona, shooting live music, weddings, commercial work, real estate and aerials.',
+    'Videography and editing in Arizona, shooting live music, weddings, commercial work, real estate and aerials.',
   /** Heading shown above the reel player. */
   reelTitle: 'Demo Reel 2026',
   reelYear: 2026,
