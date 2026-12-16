@@ -8,7 +8,7 @@ export function Services() {
         <h2 className="section-title">services</h2>
         <div className={styles.layout}>
           <p className={`statement ${styles.lead}`}>
-            Production and post, together or separately. Shoot only, edit only, or the whole thing.
+            Shooting, editing and color for live shows, weddings and brands across Arizona.
           </p>
           <ul className={styles.list}>
             {services.map((s) => (
