@@ -8,8 +8,8 @@ import styles from './Nav.module.css';
 
 /** Section links scroll on the home page; `contact` is its own page. */
 const LINKS = [
-  { label: 'work', id: 'work' },
   { label: 'reel', id: 'reel' },
+  { label: 'work', id: 'work' },
   { label: 'services', id: 'services' },
   { label: 'about', id: 'about' },
 ].filter((l) => l.id !== 'reel' || site.media.reelVideo);

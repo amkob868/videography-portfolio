@@ -10,8 +10,8 @@ export function Home() {
   return (
     <>
       <Intro />
-      <SelectedWork />
       <Reel />
+      <SelectedWork />
       <Services />
       <About />
       <ContactBlock />
