@@ -15,7 +15,7 @@ export function ContactBlock() {
             </a>
             <p className={`muted ${styles.note}`}>
               Or send a few details about your project and you’ll hear back within a couple of
-              days. Based in {site.location}, travelling anywhere the work is.
+              days.
             </p>
           </div>
           <ContactForm />

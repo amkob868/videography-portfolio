@@ -1,4 +1,3 @@
-import { site } from '@/data/site';
 import { ContactForm } from '@/components/ContactForm/ContactForm';
 import styles from './Contact.module.css';
 
@@ -9,12 +8,10 @@ export function Contact() {
         <h2 className="section-title">contact</h2>
         <div className={styles.layout}>
           <div className={styles.aside}>
-            <p className={`statement ${styles.lead}`}>
-              Have a show, a shoot or a story? <em>Let’s talk.</em>
-            </p>
+            <p className={`statement ${styles.lead}`}>Tell me about the project.</p>
             <p className="muted">
-              Send a few details and you’ll hear back within a couple of days. Based in{' '}
-              {site.location}, travelling anywhere the work is.
+              Dates, location and what you need delivered are enough to start. You’ll hear back
+              within a couple of days.
             </p>
           </div>
           <ContactForm />
