@@ -26,16 +26,18 @@ export function About() {
         </figure>
 
         <div className={styles.layout}>
-          <figure className={styles.portrait}>
-            <img
-              src={mediaUrl(site.media.portrait)}
-              alt={`Behind the camera with ${site.brand}`}
-              loading="lazy"
-              decoding="async"
-              width={1200}
-              height={1500}
-            />
-          </figure>
+          {site.media.portrait && (
+            <figure className={styles.portrait}>
+              <img
+                src={mediaUrl(site.media.portrait)}
+                alt={`Behind the camera with ${site.brand}`}
+                loading="lazy"
+                decoding="async"
+                width={1200}
+                height={1500}
+              />
+            </figure>
+          )}
           <div className={styles.text}>
             <p className={`statement ${styles.lead}`}>
               Cinematic live performance, commercial, real estate and branded content, made in

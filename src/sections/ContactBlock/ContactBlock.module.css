@@ -12,3 +12,6 @@
 .email {
   font-size: var(--text-lg);
 }
+.form {
+  margin-top: 1rem;
+}

@@ -13,8 +13,8 @@ export function Contact() {
               Have a show, a shoot or a story? <em>Let’s talk.</em>
             </p>
             <p className="muted">
-              Send a few details and I’ll reply within a couple of days. Based in {site.location},
-              travelling anywhere the work is.
+              Send a few details and you’ll hear back within a couple of days. Based in{' '}
+              {site.location}, travelling anywhere the work is.
             </p>
           </div>
           <ContactForm />

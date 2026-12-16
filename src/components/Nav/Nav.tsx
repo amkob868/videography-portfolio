@@ -12,7 +12,7 @@ const LINKS = [
   { label: 'reel', id: 'reel' },
   { label: 'services', id: 'services' },
   { label: 'about', id: 'about' },
-];
+].filter((l) => l.id !== 'reel' || site.media.reelVideo);
 const CONTACT_PATH = '/contact';
 
 /** Fixed navigation on a paper band: logo left, lowercase section links right. */
@@ -104,6 +104,15 @@ export function Nav() {
               </a>
             </li>
           ))}
+          <li>
+            <a
+              href={CONTACT_PATH}
+              onClick={goContact}
+              aria-current={route.name === 'contact' ? 'page' : undefined}
+            >
+              contact
+            </a>
+          </li>
         </ul>
 
         <button
