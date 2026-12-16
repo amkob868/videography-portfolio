@@ -17,18 +17,6 @@ import type { Project } from './types.ts';
 
 export const projects: Project[] = [
   {
-    title: 'Demo Reel 2026',
-    slug: 'demo-reel-2026',
-    category: 'Reel',
-    year: 2026,
-    thumbnail: 'demo-reel.jpg',
-    video: 'demo-reel.mp4',
-    loop: 'loops/demo-reel-57-06.mp4',
-    description:
-      'Selected work from 2026 in one cut: live sets, weddings, commercial spots and aerials across Arizona.',
-    credits: { 'Camera / Edit': 'Hyperreal Media' },
-  },
-  {
     title: 'Philip, live at Westside Blues & Jazz',
     slug: 'philip-live',
     category: 'Live Music',
@@ -39,6 +27,18 @@ export const projects: Project[] = [
     loop: 'loops/philip-20-06.mp4',
     description:
       'Full-set live performance film from Westside Blues & Jazz: a blues guitarist and his band under the club\u2019s red curtains and neon. Multi-angle coverage cut to the performance, with the room\u2019s own colour left intact.',
+    credits: { 'Camera / Edit': 'Hyperreal Media' },
+  },
+  {
+    title: 'Demo Reel 2026',
+    slug: 'demo-reel-2026',
+    category: 'Reel',
+    year: 2026,
+    thumbnail: 'demo-reel.jpg',
+    video: 'demo-reel.mp4',
+    loop: 'loops/demo-reel-57-06.mp4',
+    description:
+      'Selected work from 2026 in one cut: live sets, weddings, commercial spots and aerials across Arizona.',
     credits: { 'Camera / Edit': 'Hyperreal Media' },
   },
   {
